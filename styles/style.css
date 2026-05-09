@@ -1,0 +1,165 @@
+:root {
+    --black: #000000;
+    --gray: #d9d9d9;
+    --white: #ffffff;
+}
+
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+.loopstudios {
+    background-image: url(/assets/images/desktop/image-hero.jpg);
+    background-repeat: no-repeat;
+    
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+    min-height: 90vh;
+    color: var(--white);
+}
+
+.loopstudios header {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    padding: 50px 0px;
+}
+
+.loopstudios header nav {
+    display: flex;
+    gap: 25px;
+}
+
+.loopstudios header nav a {
+    color: var(--white);
+    font-size: 20px;
+    text-decoration: none;
+}
+
+.loopstudios header .menu {
+    display: none;
+}
+
+.loopstudios .title {
+    display: flex;
+    align-items: center;
+    margin-left: 140px;
+    width: 550px;
+    height: 250px;
+    border: 2px var(--white) solid;
+    padding: 15px;
+}
+
+.loopstudios .title h1 {
+    font-size: 60px;
+    line-height: 55px;
+    text-transform: uppercase;
+}
+
+.interactive-vr {
+
+}
+
+.our-creations {
+
+}
+
+.footer {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    padding: 35px 0px;
+
+    background-color: var(--black); 
+    color: var(--white);
+}
+
+.footer .footer-1, .footer-2 {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.footer-1 img {
+    width: 150px;
+}
+
+.footer-1 .buttons {
+    display: flex;
+    gap: 25px;
+}
+
+.footer-2 .icons {
+    display: flex;
+    align-self: flex-end;
+    gap: 20px;
+}
+
+.footer-2 p {
+    font-size: 15px;
+    color: var(--gray);
+}
+
+@media (max-width: 1024px) {
+
+}
+
+@media (max-width: 768px) {
+    .loopstudios {
+        background-image: url(/assets/images/mobile/image-hero.jpg);
+        gap: 60px;
+    }
+
+    .loopstudios header {
+        padding: 30px 0px;
+    }
+
+    .loopstudios header nav {
+        display: none;
+    }
+
+    .loopstudios header .menu {
+        display: block;
+        cursor: pointer;
+    }
+
+    .loopstudios .title {
+        width: 450px;
+        height: 250px;
+        align-self: center;
+        margin-left: 0px;
+    }
+
+    .loopstudios .title h1 {
+        font-size: 50px;
+    }
+
+    .footer {
+        flex-direction: column;
+        align-items: center;
+        gap: 30px;
+    }
+
+    .footer-1 {
+        align-items: center;
+    }
+
+    .footer-2 .icons {
+        align-self: center;
+    }
+
+}
+
+@media (max-width: 375px) {
+    .loopstudios .title {
+        width: 350px;
+        height: 150px;
+    }
+
+    .footer-1, .buttons {
+        flex-direction: column;
+    }
+}
